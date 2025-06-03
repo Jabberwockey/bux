@@ -32,7 +32,7 @@ python = "^3.10"
 optional = true
 
 [tool.poetry.group.dev.dependencies]
-pytest = "^8.3.5"
+pytest = "^8.4.0"
 poethepoet = "^0.33.1"
 pytest-cov = "^6.1.1"
 pydoctor = "^24.11.2"
